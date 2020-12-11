@@ -21,10 +21,10 @@ Como grupo 6, también tuvimos sugerencias e inquietudes que pueden mejorar la e
 
 -velocímetro 
 
-***
-
 -mapa con puntos cardinales 
+
 -botón de salida 
+
 -editor de mapas
 
 
