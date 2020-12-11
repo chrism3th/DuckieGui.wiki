@@ -1,4 +1,4 @@
-## # ##Listado de problemas
+##Listado de problemas
 
 Como grupo 6 en el proyecto de Duckietown, queremos afrontar las principales problemáticas asociadas al uso del simulador de Duckietown, de tal manera que para futuros usuarios la experiencia con el simulador sea cómoda y a la vez eficiente, y así, que cualquier persona pudiese usar el simulador.
 Recolectando información de distintas personas que han utilizado el simulador en la versión actual, tenemos los siguientes desafíos: 
