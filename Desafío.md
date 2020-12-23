@@ -17,15 +17,15 @@ La creación de mapas es poco intuitiva por dos razones, una, es que no existe u
 
 Como grupo 6, también tuvimos sugerencias e inquietudes que pueden mejorar la estadía en el simulador de Duckietown, entre ellas se encuentran las siguientes:
 
--poder manejar la cámara para estar en primera o tercera persona 
+- poder manejar la cámara para estar en primera o tercera persona 
 
--velocímetro 
+- velocímetro 
 
--mapa con puntos cardinales 
+- mapa con puntos cardinales 
 
--botón de salida 
+- botón de salida 
 
--editor de mapas
+- editor de mapas
 
 
 
